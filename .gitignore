@@ -1,0 +1,13 @@
+pycache/
+.pyc
+.env
+.env.
+node_modules/
+dashboard/node_modules/
+.vscode/
+.idea/
+cookies/
+*.json
+*.log
+*.db
+*.sqlite
